@@ -1,1 +1,29 @@
-{"apkUrl": "https://github.com/sonlucifer333-svg/see-ai/raw/main/See-AI.apk", "app": "See-AI", "brainPackageVersion": "1.3.0", "brainSha256": "4241993420967328cf3847f6556cbaf9a638536ea357ab942ef4f17c4ec15172", "brainUrl": "https://github.com/sonlucifer333-svg/see-ai/raw/main/Package-AI.apk", "channel": "stable", "featureFlags": {"math_model": true, "sidebar": true, "voice_chat": true, "natural_openers": true}, "features": ["1295 natural openers", "sidebar named topics", "natural voice never stops listening", "math model", "follow-up memory"], "minVersion": "1.0.0", "notes": "See-AI v1.4.4 + Package-AI v1.3.0 by aaayafuj. History preserved.", "publishedAt": "2026-12-18", "sha256": "cc4a193f20d793ebc07201cacd136bedd537d958fd591ed1c87f68b69f62839f", "version": "1.4.4", "versionCode": 13}
+{
+ "apkUrl": "https://github.com/sonlucifer333-svg/see-ai/raw/main/See-AI.apk",
+ "app": "See-AI",
+ "brainPackageVersion": "1.4.0",
+ "brainSha256": "040ca916b57927715a40f55f4846915509986d8ee752459ef745d59657ae8ccf",
+ "brainUrl": "https://github.com/sonlucifer333-svg/see-ai/raw/main/Package-AI.apk",
+ "channel": "stable",
+ "featureFlags": {
+  "math_model": true,
+  "sidebar": true,
+  "voice_chat": true,
+  "natural_openers": true,
+  "v_me": true
+ },
+ "features": [
+  "V-Me model (Nmap+OZAR-OS+Python systems)",
+  "1295 natural openers",
+  "sidebar named topics",
+  "natural voice never stops listening",
+  "math model",
+  "follow-up memory"
+ ],
+ "minVersion": "1.0.0",
+ "notes": "See-AI v1.5.0 + Package-AI v1.4.0 by aaayafuj. New model V-Me: Nmap + OZAR-OS + Python systems, 696 pairs, ~747k tokens. History preserved.",
+ "publishedAt": "2026-12-18",
+ "sha256": "2ba1ff8c7fd6bcda473f955f00f8782db3e4887c84a009f2ff1cf8fe9adc26aa",
+ "version": "1.5.0",
+ "versionCode": 14
+}
