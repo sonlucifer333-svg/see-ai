@@ -1,8 +1,8 @@
 {
  "apkUrl": "https://github.com/sonlucifer333-svg/see-ai/raw/main/See-AI.apk",
  "app": "See-AI",
- "brainPackageVersion": "1.4.0",
- "brainSha256": "040ca916b57927715a40f55f4846915509986d8ee752459ef745d59657ae8ccf",
+ "brainPackageVersion": "1.5.0",
+ "brainSha256": "ea83b3faa0b25781a0e2a8914bd254628b83a449cafd68fb06e4b888cede9cd9",
  "brainUrl": "https://github.com/sonlucifer333-svg/see-ai/raw/main/Package-AI.apk",
  "channel": "stable",
  "featureFlags": {
@@ -10,9 +10,11 @@
   "sidebar": true,
   "voice_chat": true,
   "natural_openers": true,
-  "v_me": true
+  "v_me": true,
+  "lar_x": true
  },
  "features": [
+  "Lar-X advanced agent model (12,800 examples)",
   "V-Me model (Nmap+OZAR-OS+Python systems)",
   "1295 natural openers",
   "sidebar named topics",
@@ -21,9 +23,9 @@
   "follow-up memory"
  ],
  "minVersion": "1.0.0",
- "notes": "See-AI v1.5.0 + Package-AI v1.4.0 by aaayafuj. New model V-Me: Nmap + OZAR-OS + Python systems, 696 pairs, ~747k tokens. History preserved.",
+ "notes": "See-AI v1.6.0 + Package-AI v1.5.0 by aaayafuj. New model Lar-X: advanced agent, 12,800 training examples, 1,000 indexed on phone. History preserved.",
  "publishedAt": "2026-12-18",
- "sha256": "2ba1ff8c7fd6bcda473f955f00f8782db3e4887c84a009f2ff1cf8fe9adc26aa",
- "version": "1.5.0",
- "versionCode": 14
+ "sha256": "8a9be8b61ac1fe18ebc01577050e036cda98f103bf240793ae45c15d56309a03",
+ "version": "1.6.0",
+ "versionCode": 15
 }
